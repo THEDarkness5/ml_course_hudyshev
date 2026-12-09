@@ -1,0 +1,61 @@
+{
+  "random_forest": {
+    "Accuracy": 0.7729,
+    "Precision": 0.5584,
+    "Recall": 0.6898,
+    "F1": 0.6172,
+    "ROC-AUC": 0.8392,
+    "Time (sec)": 1.194
+  },
+  "xgboost": {
+    "Accuracy": 0.7991,
+    "Precision": 0.6564,
+    "Recall": 0.5107,
+    "F1": 0.5744,
+    "ROC-AUC": 0.8411,
+    "Time (sec)": 3.561
+  },
+  "lightgbm": {
+    "Accuracy": 0.7551,
+    "Precision": 0.5271,
+    "Recall": 0.754,
+    "F1": 0.6205,
+    "ROC-AUC": 0.8384,
+    "Time (sec)": 5.941
+  },
+  "catboost": {
+    "Accuracy": 0.8027,
+    "Precision": 0.6667,
+    "Recall": 0.5134,
+    "F1": 0.5801,
+    "ROC-AUC": 0.845,
+    "Time (sec)": 3.532
+  },
+  "stacking_bonus": {
+    "Accuracy": 0.8027,
+    "Precision": 0.6491,
+    "Recall": 0.5588,
+    "F1": 0.6006,
+    "ROC-AUC": 0.8445
+  },
+  "best_model": "LightGBM (Optuna)",
+  "best_cv_roc_auc": 0.8485,
+  "best_test_metrics": {
+    "Accuracy": 0.7495,
+    "Precision": 0.5181,
+    "Recall": 0.8048,
+    "F1": 0.6304,
+    "ROC-AUC": 0.8448
+  },
+  "best_params": {
+    "n_estimators": 200,
+    "num_leaves": 15,
+    "max_depth": 4,
+    "learning_rate": 0.0312,
+    "subsample": 0.82,
+    "colsample_bytree": 0.78,
+    "min_child_samples": 35,
+    "reg_alpha": 0.45,
+    "reg_lambda": 2.5
+  }
+}

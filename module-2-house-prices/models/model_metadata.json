@@ -1,0 +1,25 @@
+{
+  "trained_at": "2026-12-09",
+  "python": "3.12.3",
+  "libraries": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0",
+    "requests": "2.34.2"
+  },
+  "dataset": "House Prices — Advanced Regression Techniques (Kaggle)",
+  "n_train_rows": 1166,
+  "n_holdout_rows": 292,
+  "n_features": 226,
+  "target": "SalePrice_log = log1p(SalePrice); обратное преобразование — np.expm1",
+  "split": {
+    "test_size": 0.2,
+    "random_state": 42
+  },
+  "best_model": "ElasticNet",
+  "removed_outliers_rule": "GrLivArea > 4000 and SalePrice < 300000"
+}
